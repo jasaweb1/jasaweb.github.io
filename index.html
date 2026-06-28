@@ -1,0 +1,2692 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- =================================================
+       SEO META TAGS
+       ================================================= -->
+    <title>
+      Jasa Joki Web | Website | Android | Laravel | Database | Skripsi IT
+    </title>
+    <meta
+      name="description"
+      content="Jasa Joki Web melayani pembuatan website profesional, aplikasi Android, sistem informasi, database, Laravel, PHP, React, tugas kuliah IT, skripsi, debugging, dan konsultasi project dengan harga terjangkau."
+    />
+    <meta
+      name="keywords"
+      content="joki coding, joki web palembang, jasa website, joki skripsi it, jasa pembuatan laravel, jasa aplikasi android, database mysql, software house palembang, joki tugas kuliah IT"
+    />
+    <meta name="author" content="Jasa Joki Web" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jokiwebpalembang.github.io/" />
+    <meta
+      property="og:title"
+      content="Jasa Joki Web | Website | Android | Laravel | Database | Skripsi IT"
+    />
+    <meta
+      property="og:description"
+      content="Jasa Joki Web melayani pembuatan website profesional, aplikasi Android, sistem informasi, database, Laravel, PHP, React, tugas kuliah IT, skripsi, debugging, dan konsultasi project."
+    />
+    <meta property="og:image" content="assets/images/hero-illustration.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta
+      property="twitter:url"
+      content="https://jokiwebpalembang.github.io/"
+    />
+    <meta
+      property="twitter:title"
+      content="Jasa Joki Web | Website | Android | Laravel | Database | Skripsi IT"
+    />
+    <meta
+      property="twitter:description"
+      content="Jasa Joki Web melayani pembuatan website profesional, aplikasi Android, sistem informasi, database, Laravel, PHP, React, tugas kuliah IT, skripsi, debugging, dan konsultasi project."
+    />
+    <meta
+      property="twitter:image"
+      content="assets/images/hero-illustration.png"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+    <!-- =================================================
+       FONTS & STYLES
+       ================================================= -->
+    <!-- Google Fonts - Poppins & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- AOS (Animate On Scroll) -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="dark-theme">
+    <!-- =================================================
+       LOADING SCREEN
+       ================================================= -->
+    <div id="loader" class="loader-container">
+      <div class="loader-content">
+        <div class="loader-logo">
+          <span class="logo-accent">&lt;</span>Jasa<span class="logo-brand">
+            Joki Web</span
+          ><span class="logo-accent">/&gt;</span>
+        </div>
+        <div class="loader-spinner"></div>
+        <p class="loader-text">Loading premium experience...</p>
+      </div>
+    </div>
+
+    <!-- =================================================
+       SCROLL PROGRESS BAR
+       ================================================= -->
+    <div class="scroll-progress-container">
+      <div id="scrollProgress" class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- =================================================
+       NAVBAR (HEADER)
+       ================================================= -->
+    <header id="navbar" class="main-header">
+      <div class="container navbar-wrapper">
+        <a href="#beranda" class="logo">
+          <span class="logo-accent">&lt;</span>Jasa<span class="logo-brand">
+            Joki Web</span
+          ><span class="logo-accent">/&gt;</span>
+        </a>
+
+        <!-- Desktop Navigation Menu -->
+        <nav class="nav-menu">
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="#beranda" class="nav-link active">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a href="#tentang" class="nav-link">Tentang</a>
+            </li>
+            <li class="nav-item">
+              <a href="#layanan" class="nav-link">Layanan</a>
+            </li>
+            <li class="nav-item">
+              <a href="#portofolio" class="nav-link">Portofolio</a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#testimoni" class="nav-link">Testimoni</a>
+            </li>
+            <li class="nav-item"><a href="#faq" class="nav-link">FAQ</a></li>
+            <li class="nav-item">
+              <a href="#kontak" class="nav-link">Kontak</a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Right Side Controls -->
+        <div class="nav-controls">
+          <!-- Theme Toggle -->
+          <button
+            id="themeToggle"
+            class="theme-toggle-btn"
+            aria-label="Toggle Theme"
+          >
+            <i class="fa-solid fa-moon moon-icon"></i>
+            <i class="fa-solid fa-sun sun-icon"></i>
+          </button>
+
+          <!-- CTA Button -->
+          <a
+            href="https://wa.me/6283199745933?text=Halo%20Admin%20Jasa%20Joki%20Web,%20saya%20ingin%20konsultasi%20project%20saya..."
+            target="_blank"
+            class="btn btn-primary btn-navbar"
+          >
+            <span>Konsultasi Gratis</span>
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+
+          <!-- Mobile Hamburg Menu -->
+          <button id="hamburger" class="hamburger-menu" aria-label="Menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div id="mobileOverlay" class="mobile-nav-overlay">
+      <nav class="mobile-nav">
+        <ul class="mobile-nav-list">
+          <li><a href="#beranda" class="mobile-nav-link">Beranda</a></li>
+          <li><a href="#tentang" class="mobile-nav-link">Tentang</a></li>
+          <li><a href="#layanan" class="mobile-nav-link">Layanan</a></li>
+          <li><a href="#portofolio" class="mobile-nav-link">Portofolio</a></li>
+
+          <li><a href="#testimoni" class="mobile-nav-link">Testimoni</a></li>
+          <li><a href="#faq" class="mobile-nav-link">FAQ</a></li>
+          <li><a href="#kontak" class="mobile-nav-link">Kontak</a></li>
+          <li class="mobile-nav-cta">
+            <a
+              href="https://wa.me/6283199745933?text=Halo%20Admin%20Jasa%20Joki%20Web,%20saya%20ingin%20konsultasi%20project%20saya..."
+              target="_blank"
+              class="btn btn-primary w-full text-center"
+            >
+              <span>Konsultasi Gratis</span>
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- =================================================
+       HERO SECTION
+       ================================================= -->
+    <section id="beranda" class="hero-section">
+      <!-- Animated background particles/grids -->
+      <div class="hero-bg-grid"></div>
+      <div class="glow-orb orb-1"></div>
+      <div class="glow-orb orb-2"></div>
+
+      <div class="container hero-wrapper">
+        <!-- Left Hero Column -->
+        <div
+          class="hero-content"
+          data-aos="fade-right"
+          data-aos-duration="1000"
+        >
+          <div class="hero-badge">
+            <i class="fa-solid fa-code"></i>
+            <span>Premium Digital Software Agency</span>
+          </div>
+          <h1 class="hero-title">Jasa Joki Web</h1>
+
+          <!-- Typing Animation Subtitle -->
+          <div class="hero-subtitle">
+            <span>Melayani pembuatan </span>
+            <span id="typing-text" class="typing-effect"></span>
+          </div>
+
+          <p class="hero-description">
+            Mengerjakan pembuatan website, aplikasi, sistem informasi, database,
+            tugas kuliah IT, skripsi, debugging program, serta konsultasi
+            project dengan hasil profesional, pengerjaan cepat, dan terpercaya.
+          </p>
+
+          <div class="hero-buttons">
+            <a
+              href="https://wa.me/6283199745933?text=Halo%20Admin%20Jasa%20Joki%20Web,%20saya%20ingin%20order%20project%20IT..."
+              target="_blank"
+              class="btn btn-gradient"
+            >
+              <span>Hubungi WhatsApp</span>
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="#portofolio" class="btn btn-outline">
+              <span>Lihat Portofolio</span>
+              <i class="fa-solid fa-arrow-down"></i>
+            </a>
+          </div>
+
+          <!-- Trust Mini Badges -->
+          <div class="hero-trust">
+            <div class="trust-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Garansi Revisi</span>
+            </div>
+            <div class="trust-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Pengerjaan Cepat</span>
+            </div>
+            <div class="trust-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Bisa Konsultasi</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero Column (Illustration) -->
+        <div class="hero-graphic" data-aos="fade-left" data-aos-duration="1000">
+          <div class="graphic-wrapper">
+            <!-- Glass Card Overlay -->
+            <div class="graphic-card card-top">
+              <i class="fa-solid fa-bolt text-yellow-500"></i>
+              <span>Pengerjaan Kilat & Tepat Waktu</span>
+            </div>
+            <div class="graphic-card card-bottom">
+              <i class="fa-solid fa-shield-halved text-blue-500"></i>
+              <span>Data & Source Code Aman</span>
+            </div>
+            <img
+              src="assets/images/hero-illustration.png"
+              alt="Programmer Modern Illustration"
+              class="img-fluid hero-img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+       KENAPA MEMILIH KAMI (ABOUT)
+       ================================================= -->
+    <section id="tentang" class="why-choose-us">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tagline">Keunggulan Layanan</span>
+          <h2 class="section-title">Mengapa Banyak Pelanggan Memilih Kami?</h2>
+          <p class="section-subtitle">
+            Kami berdedikasi memberikan hasil terbaik dengan standar
+            professional software house untuk menjamin kepuasan pelanggan.
+          </p>
+        </div>
+
+        <!-- Benefits Grid -->
+        <div class="benefits-grid">
+          <!-- Card 1 -->
+          <div class="benefit-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <h3 class="benefit-title">Profesional</h3>
+            <p class="benefit-desc">
+              Dikerjakan oleh tim engineer berpengalaman dengan struktur code
+              bersih, aman, terdokumentasi, dan standar industri.
+            </p>
+          </div>
+          <!-- Card 2 -->
+          <div class="benefit-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <h3 class="benefit-title">Tepat Waktu</h3>
+            <p class="benefit-desc">
+              Komitmen tinggi untuk menyelesaikan project sebelum tenggat waktu
+              yang disepakati demi kelancaran kebutuhan Anda.
+            </p>
+          </div>
+          <!-- Card 3 -->
+          <div class="benefit-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-tags"></i>
+            </div>
+            <h3 class="benefit-title">Harga Terjangkau</h3>
+            <p class="benefit-desc">
+              Harga bersahabat untuk mahasiswa dan UMKM dengan fleksibilitas
+              sistem pembayaran DP terlebih dahulu.
+            </p>
+          </div>
+          <!-- Card 4 -->
+          <div class="benefit-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-rotate-left"></i>
+            </div>
+            <h3 class="benefit-title">Revisi Gratis</h3>
+            <p class="benefit-desc">
+              Menyediakan fasilitas konsultasi & revisi gratis jika hasil belum
+              sesuai kesepakatan awal demi kepuasan maksimal.
+            </p>
+          </div>
+          <!-- Card 5 -->
+          <div class="benefit-card" data-aos="fade-up" data-aos-delay="500">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3 class="benefit-title">Garansi</h3>
+            <p class="benefit-desc">
+              Garansi error free. Jika ditemukan bug atau program error setelah
+              project diserahkan, tim kami akan langsung memperbaikinya.
+            </p>
+          </div>
+          <!-- Card 6 -->
+          <div class="benefit-card" data-aos="fade-up" data-aos-delay="600">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-lock"></i>
+            </div>
+            <h3 class="benefit-title">Data Aman</h3>
+            <p class="benefit-desc">
+              Kerahasiaan data pribadi client, ide bisnis, database, serta
+              source code dijamin 100% aman dan tidak disebarluaskan.
+            </p>
+          </div>
+          <!-- Card 7 -->
+          <div class="benefit-card" data-aos="fade-up" data-aos-delay="700">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-comments-dollar"></i>
+            </div>
+            <h3 class="benefit-title">Fast Response</h3>
+            <p class="benefit-desc">
+              Admin dan developer responsif melayani tanya-jawab, update
+              progres, dan konsultasi teknis seputar project Anda.
+            </p>
+          </div>
+          <!-- Card 8 -->
+          <div class="benefit-card" data-aos="fade-up" data-aos-delay="800">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <h3 class="benefit-title">Support Setelah Project</h3>
+            <p class="benefit-desc">
+              Kami tetap mendampingi Anda untuk deployment hosting, cara
+              pengoperasian aplikasi, hingga penjelasan baris kode program.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+       LAYANAN (SERVICES) SECTION
+       ================================================= -->
+    <section id="layanan" class="services-section">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tagline">Apa Yang Kami Lakukan</span>
+          <h2 class="section-title">Layanan IT Lengkap & Profesional</h2>
+          <p class="section-subtitle">
+            Kami menyediakan solusi IT end-to-end yang disesuaikan dengan
+            kebutuhan akademik, bisnis UMKM, hingga startup korporat.
+          </p>
+        </div>
+
+        <!-- Services Grid (16 Cards) -->
+        <div class="services-grid">
+          <!-- 1. Website -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="50">
+            <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+            <h3 class="service-title">Website</h3>
+            <p class="service-desc">
+              Pembuatan website custom interaktif (Fullstack) untuk berbagai
+              kebutuhan dengan UI/UX premium.
+            </p>
+          </div>
+          <!-- 2. Landing Page -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
+            <div class="service-icon"><i class="fa-solid fa-rocket"></i></div>
+            <h3 class="service-title">Landing Page</h3>
+            <p class="service-desc">
+              Halaman penjualan yang dioptimalkan untuk konversi tinggi, loading
+              cepat, dan responsif.
+            </p>
+          </div>
+          <!-- 3. Company Profile -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="150">
+            <div class="service-icon">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <h3 class="service-title">Company Profile</h3>
+            <p class="service-desc">
+              Website profil perusahaan elegan untuk meningkatkan kredibilitas
+              bisnis Anda di internet.
+            </p>
+          </div>
+          <!-- 4. E-Commerce -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
+            <div class="service-icon">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+            <h3 class="service-title">E-Commerce</h3>
+            <p class="service-desc">
+              Toko online lengkap dengan sistem keranjang, catalog, checkout,
+              dan integrasi payment gateway.
+            </p>
+          </div>
+          <!-- 5. Laravel -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="250">
+            <div class="service-icon"><i class="fa-brands fa-laravel"></i></div>
+            <h3 class="service-title">Laravel</h3>
+            <p class="service-desc">
+              Sistem berbasis framework Laravel dengan clean architecture,
+              security tinggi, dan robust MVC.
+            </p>
+          </div>
+          <!-- 6. PHP Native -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+            <div class="service-icon"><i class="fa-brands fa-php"></i></div>
+            <h3 class="service-title">PHP Native</h3>
+            <p class="service-desc">
+              Web programming berbasis PHP terstruktur, modular, dan ringan
+              cocok untuk pemula.
+            </p>
+          </div>
+          <!-- 7. React -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="350">
+            <div class="service-icon"><i class="fa-brands fa-react"></i></div>
+            <h3 class="service-title">React</h3>
+            <p class="service-desc">
+              Single Page Application (SPA) responsive dengan React JS untuk
+              performa render kilat.
+            </p>
+          </div>
+          <!-- 8. Android -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="400">
+            <div class="service-icon"><i class="fa-brands fa-android"></i></div>
+            <h3 class="service-title">Android App</h3>
+            <p class="service-desc">
+              Pengembangan aplikasi Android native menggunakan Android Studio
+              (Java/Kotlin) yang smooth.
+            </p>
+          </div>
+          <!-- 9. Desktop -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="450">
+            <div class="service-icon"><i class="fa-solid fa-desktop"></i></div>
+            <h3 class="service-title">Desktop App</h3>
+            <p class="service-desc">
+              Software standalone PC/Laptop berbasis Java (NetBeans) atau C#
+              dengan database lokal/cloud.
+            </p>
+          </div>
+          <!-- 10. Database -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="500">
+            <div class="service-icon"><i class="fa-solid fa-database"></i></div>
+            <h3 class="service-title">Database MySQL</h3>
+            <p class="service-desc">
+              Desain ERD, normalisasi skema tabel, query kompleks, query
+              optimization, store procedure, trigger.
+            </p>
+          </div>
+          <!-- 11. API -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="550">
+            <div class="service-icon">
+              <i class="fa-solid fa-network-wired"></i>
+            </div>
+            <h3 class="service-title">API Development</h3>
+            <p class="service-desc">
+              Pembuatan RESTful API menggunakan PHP/NodeJS, pengujian Postman,
+              serta integrasi pihak ketiga.
+            </p>
+          </div>
+          <!-- 12. UI/UX -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="600">
+            <div class="service-icon">
+              <i class="fa-solid fa-compass-drafting"></i>
+            </div>
+            <h3 class="service-title">UI/UX Design</h3>
+            <p class="service-desc">
+              Perancangan mockup, wireframe, user flow, hingga prototype
+              interaktif menggunakan Figma.
+            </p>
+          </div>
+          <!-- 13. Joki Tugas -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="650">
+            <div class="service-icon">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <h3 class="service-title">Joki Tugas IT</h3>
+            <p class="service-desc">
+              Bantuan pengerjaan tugas coding kuliah, UTS/UAS pemrograman
+              terstruktur dan algoritma.
+            </p>
+          </div>
+          <!-- 14. Skripsi IT -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="700">
+            <div class="service-icon">
+              <i class="fa-solid fa-book-bookmark"></i>
+            </div>
+            <h3 class="service-title">Skripsi Informatika</h3>
+            <p class="service-desc">
+              Bimbingan & pembuatan program skripsi/thesis sistem informasi
+              lengkap, siap sidang dan demo.
+            </p>
+          </div>
+          <!-- 15. Debugging -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="750">
+            <div class="service-icon">
+              <i class="fa-solid fa-bug-slash"></i>
+            </div>
+            <h3 class="service-title">Debugging Program</h3>
+            <p class="service-desc">
+              Mencari error/bug pada kode program Anda, optimasi script, dan
+              memperbaiki fungsi gagal.
+            </p>
+          </div>
+          <!-- 16. Hosting -->
+          <div class="service-card" data-aos="zoom-in" data-aos-delay="800">
+            <div class="service-icon"><i class="fa-solid fa-server"></i></div>
+            <h3 class="service-title">Hosting & Domain</h3>
+            <p class="service-desc">
+              Bantuan sewa hosting, cloud VPS, domain, SSL gratis, setting
+              cPanel, upload deploy production.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+       STATISTIK (NUMERIC COUNTERS)
+       ================================================= -->
+    <section class="stats-section">
+      <div class="container stats-wrapper">
+        <div class="stats-grid">
+          <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="stat-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="stat-number" data-target="350">0</div>
+            <div class="stat-label">Project Selesai</div>
+          </div>
+          <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="stat-icon"><i class="fa-solid fa-face-smile"></i></div>
+            <div class="stat-number" data-target="280">0</div>
+            <div class="stat-label">Client Puas</div>
+          </div>
+          <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+            <div class="stat-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <div class="stat-number" data-target="98" data-suffix="%">0</div>
+            <div class="stat-label">Kepuasan Pelanggan</div>
+          </div>
+          <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+            <div class="stat-icon"><i class="fa-solid fa-headset"></i></div>
+            <div class="stat-number-text">24/7</div>
+            <div class="stat-label">Support Siaga</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+       PORTOFOLIO SECTION (FILTERABLE PROJECT CARDS)
+       ================================================= -->
+    <section id="portofolio" class="portfolio-section">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tagline">Showcase Karya</span>
+          <h2 class="section-title">Portofolio Project</h2>
+          <p class="section-subtitle">
+            Berikut beberapa contoh project yang telah kami kerjakan untuk
+            mahasiswa, UMKM, perusahaan, maupun kebutuhan pribadi.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="portfolio-filters" data-aos="fade-up">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="website">Website</button>
+          <button class="filter-btn" data-filter="android">Android</button>
+          <button class="filter-btn" data-filter="desktop">Desktop</button>
+          <button class="filter-btn" data-filter="ui-ux">UI UX</button>
+          <button class="filter-btn" data-filter="database">Database</button>
+          <button class="filter-btn" data-filter="laravel">Laravel</button>
+          <button class="filter-btn" data-filter="php">PHP</button>
+          <button class="filter-btn" data-filter="java">Java</button>
+          <button class="filter-btn" data-filter="react">React</button>
+        </div>
+
+        <!-- Portfolio Grid (18 Cards) -->
+        <div id="portfolioGrid" class="portfolio-grid">
+          <!-- Project cards statically listed for SEO and dynamic filtering. -->
+
+          <!-- Project 1: E-Commerce Songket Palembang Cantik (Website, PHP, Database) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website php database"
+            data-aos="fade-up"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/web-template-2.svg"
+                alt="Website Toko Online (E-Commerce)"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="1"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Website Toko Online (E-Commerce)</h3>
+              <p class="card-desc">
+                Platform toko online lengkap terintegrasi sistem pengiriman
+                kurir, payment gateway, serta panel manajemen produk dan stok
+                berbasis web.
+              </p>
+              <div class="card-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span
+                ><span>PHP</span><span>MySQL</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2026</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="1"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Sistem E-Klinik Al-Syifa Palembang (Website, Laravel, Database, PHP) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website laravel database php"
+            data-aos="fade-up"
+            data-aos-delay="50"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/web-template-1.svg"
+                alt="Sistem Informasi Manajemen Klinik"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="2"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Sistem Informasi Manajemen Klinik</h3>
+              <p class="card-desc">
+                Sistem antrean pendaftaran online pasien klinik terintegrasi
+                Rekam Medis Elektronik (RME) dokter dan manajemen inventori
+                obat.
+              </p>
+              <div class="card-tags">
+                <span>Laravel</span><span>MySQL</span><span>Tailwind CSS</span
+                ><span>PHP</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2025</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="2"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Resto Pempek Candy Online Ordering (Website, PHP) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website php"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/web-template-2.svg"
+                alt="Aplikasi Pemesanan Restoran Online"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="3"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Aplikasi Pemesanan Restoran Online</h3>
+              <p class="card-desc">
+                Aplikasi e-menu pemesanan makanan online terintegrasi kalkulator
+                ongkir, notifikasi kasir otomatis, serta cetak invoice
+                pembelian.
+              </p>
+              <div class="card-tags">
+                <span>PHP Native</span><span>MySQL</span><span>Bootstrap</span
+                ><span>JS</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2026</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="3"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Grand Zuri Palembang Room Booking System (Website, Laravel, Database, PHP) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website laravel database php"
+            data-aos="fade-up"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/web-template-3.svg"
+                alt="Sistem Reservasi Kamar Hotel"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="4"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Sistem Reservasi Kamar Hotel</h3>
+              <p class="card-desc">
+                Sistem reservasi kamar hotel real-time dengan denah lantai
+                interaktif, email reminder, dan manajemen housekeeping.
+              </p>
+              <div class="card-tags">
+                <span>Laravel</span><span>MySQL</span><span>AJAX</span
+                ><span>CSS Grid</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2025</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="4"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5: Clean & Fresh Laundry Plaju App (Website, PHP, Database) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website php database"
+            data-aos="fade-up"
+            data-aos-delay="50"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/desktop-template.svg"
+                alt="Aplikasi Manajemen Laundry"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="5"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Aplikasi Manajemen Laundry</h3>
+              <p class="card-desc">
+                Aplikasi kasir laundry kiloan & satuan terintegrasi notifikasi
+                status pengerjaan otomatis via WhatsApp.
+              </p>
+              <div class="card-tags">
+                <span>PHP Native</span><span>MySQL</span><span>AdminLTE</span
+                ><span>jQuery</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2026</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="5"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6: Sriwijaya Rent Car Palembang Portal (Website, PHP) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website php"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/web-template-2.svg"
+                alt="Sistem Pemesanan Rental Kendaraan"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="6"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Sistem Pemesanan Rental Kendaraan</h3>
+              <p class="card-desc">
+                Aplikasi pemesanan sewa kendaraan dengan opsi lepas kunci atau
+                supir, lengkap dengan tracking masa sewa armada.
+              </p>
+              <div class="card-tags">
+                <span>PHP Native</span><span>MySQL</span><span>Vanilla CSS</span
+                ><span>JS</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2025</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="6"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 7: Portal E-Learning SMA Negeri 3 Palembang (Website, PHP) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website php"
+            data-aos="fade-up"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/web-template-3.svg"
+                alt="Portal Website & E-Learning Sekolah"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="7"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Portal Website & E-Learning Sekolah</h3>
+              <p class="card-desc">
+                Website resmi sekolah sekaligus platform e-learning untuk
+                mengakses materi pelajaran, pengumpulan tugas, dan rekap nilai.
+              </p>
+              <div class="card-tags">
+                <span>PHP Native</span><span>Bootstrap 5</span><span>MySQL</span
+                ><span>AOS</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2026</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="7"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 8: Sistem Informasi Desa Jakabaring (Website, PHP) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website php"
+            data-aos="fade-up"
+            data-aos-delay="50"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/web-template-1.svg"
+                alt="Sistem Informasi Administrasi Desa"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="8"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Sistem Informasi Administrasi Desa</h3>
+              <p class="card-desc">
+                Sistem administrasi desa untuk pengajuan surat-surat resmi
+                secara mandiri oleh warga demi efisiensi layanan kantor desa.
+              </p>
+              <div class="card-tags">
+                <span>PHP Native</span><span>MySQL</span><span>CSS Custom</span
+                ><span>JS</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2025</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="8"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 9: Sriwijaya Digital Agency Company Profile (Website, React) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website react ui-ux"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/web-template-3.svg"
+                alt="Website Company Profile Digital Agency"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="9"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Website Company Profile Digital Agency</h3>
+              <p class="card-desc">
+                Website profil perusahaan agensi digital dengan gaya modern,
+                transisi halaman Framer Motion, dan optimasi SEO.
+              </p>
+              <div class="card-tags">
+                <span>ReactJS</span><span>Framer Motion</span
+                ><span>Styled-Components</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2026</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="9"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 10: Ampera Tour & Travel Booking System (Website, React, Database) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website react database"
+            data-aos="fade-up"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/web-template-2.svg"
+                alt="Platform Pemesanan Paket Wisata Online"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="10"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Platform Pemesanan Paket Wisata Online</h3>
+              <p class="card-desc">
+                Platform pemesanan paket wisata lokal lengkap dengan akomodasi,
+                transportasi, dan e-ticket berbasis web.
+              </p>
+              <div class="card-tags">
+                <span>React JS</span><span>NodeJS</span><span>Express</span
+                ><span>MongoDB</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2026</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="10"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 11: Undangan Nikah Digital Budi & Shinta (Website, UI-UX) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website ui-ux"
+            data-aos="fade-up"
+            data-aos-delay="50"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/uiux-template.svg"
+                alt="Website Undangan Pernikahan Digital"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="11"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Website Undangan Pernikahan Digital</h3>
+              <p class="card-desc">
+                Website undangan pernikahan digital responsif premium dengan
+                efek glassmorphism, musik, RSVP, dan map lokasi.
+              </p>
+              <div class="card-tags">
+                <span>HTML5</span><span>CSS Glassmorphism</span><span>JS</span
+                ><span>AOS</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2025</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="11"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 12: Kemplang Tunu Asli Palembang Catalog (Website, Laravel) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website laravel"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/web-template-1.svg"
+                alt="Website Katalog Produk UMKM"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="12"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Website Katalog Produk UMKM</h3>
+              <p class="card-desc">
+                Website katalog promosi produk UMKM lokal untuk mempermudah
+                penjualan grosir dan eceran secara online.
+              </p>
+              <div class="card-tags">
+                <span>Laravel</span><span>Tailwind CSS</span><span>PHP</span
+                ><span>MySQL</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2026</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="12"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 13: Sistem Gudang Semen Baturaja (Website, Laravel, Database, PHP) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website laravel database php"
+            data-aos="fade-up"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/desktop-template.svg"
+                alt="Sistem Informasi Manajemen Gudang"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="13"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Sistem Informasi Manajemen Gudang</h3>
+              <p class="card-desc">
+                Sistem pelacakan inventori stok pergudangan perusahaan, mencatat
+                barang masuk, keluar, dan approval manajer gudang.
+              </p>
+              <div class="card-tags">
+                <span>Laravel</span><span>MySQL</span><span>Bootstrap</span
+                ><span>AdminLTE</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2025</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="13"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 14: Absensi GPS Karyawan PT Pusri (Website, Laravel, PHP, Database) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website laravel php database"
+            data-aos="fade-up"
+            data-aos-delay="50"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/web-template-1.svg"
+                alt="Sistem Absensi Karyawan Berbasis GPS"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="14"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Sistem Absensi Karyawan Berbasis GPS</h3>
+              <p class="card-desc">
+                Aplikasi presensi online karyawan berbasis koordinat GPS
+                handphone dengan radius geofencing aman dan laporan bulanan.
+              </p>
+              <div class="card-tags">
+                <span>Laravel</span><span>MySQL</span><span>LeafletJS Map</span
+                ><span>PHP</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2026</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="14"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 15: Portal Siakad Universitas Sriwijaya (UNSRI) (Website, Laravel, Database, PHP) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website laravel database php"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/desktop-template.svg"
+                alt="Sistem Informasi Akademik (SIAKAD)"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="15"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Sistem Informasi Akademik (SIAKAD)</h3>
+              <p class="card-desc">
+                Sistem Informasi Akademik perguruan tinggi untuk input KRS
+                online, melihat KHS nilai IPK, dan jadwal kuliah mahasiswa.
+              </p>
+              <div class="card-tags">
+                <span>Laravel</span><span>MySQL</span><span>React UI</span
+                ><span>ChartJS</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2026</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="15"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 16: Aplikasi POS Koperasi Unsri (Desktop, Java, Database) -->
+          <div
+            class="portfolio-card show"
+            data-categories="desktop java database"
+            data-aos="fade-up"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/desktop-template.svg"
+                alt="Aplikasi Kasir Point of Sale (POS) Desktop"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="16"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-desktop"></i> Desktop</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">
+                Aplikasi Kasir Point of Sale (POS) Desktop
+              </h3>
+              <p class="card-desc">
+                Aplikasi kasir minimarket berbasis Java NetBeans offline,
+                mendukung scan barcode, cetak struk thermal, dan laporan
+                keuangan.
+              </p>
+              <div class="card-tags">
+                <span>Java Swing</span><span>MySQL JDBC</span
+                ><span>JasperReport</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2025</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="16"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 17: Android Sales Order PT MDP Palembang (Android, Java, Database) -->
+          <div
+            class="portfolio-card show"
+            data-categories="android java database"
+            data-aos="fade-up"
+            data-aos-delay="50"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/mobile-template-1.svg"
+                alt="Aplikasi Android Sales Force & Order Entry"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="17"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-brands fa-android"></i> Android</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">
+                Aplikasi Android Sales Force & Order Entry
+              </h3>
+              <p class="card-desc">
+                Aplikasi Android native untuk tim sales force dalam entry order
+                pesanan toko, terintegrasi ke database server pusat perusahaan.
+              </p>
+              <div class="card-tags">
+                <span>Android Studio</span><span>Java</span><span>SQLite</span
+                ><span>Retrofit API</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2026</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="17"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 18: Dashboard Monitor Transaksi JJP (Website, React, UI-UX, Database) -->
+          <div
+            class="portfolio-card show"
+            data-categories="website react ui-ux database"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="card-img-wrapper">
+              <img
+                src="assets/images/web-template-1.svg"
+                alt="Dashboard Admin & Monitoring Transaksi"
+                class="portfolio-img"
+              />
+              <div class="card-overlay">
+                <button
+                  class="btn btn-primary btn-detail-trigger"
+                  data-project-id="18"
+                >
+                  Lihat Detail
+                </button>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-meta">
+                <span class="card-category"
+                  ><i class="fa-solid fa-globe"></i> Website</span
+                >
+                <span class="card-badge bg-green">Selesai</span>
+              </div>
+              <h3 class="card-title">Dashboard Admin & Monitoring Transaksi</h3>
+              <p class="card-desc">
+                Dashboard CMS analitik monitoring pesanan dan transaksi bisnis
+                secara real-time dengan grafik interaktif dan hak akses
+                multi-role.
+              </p>
+              <div class="card-tags">
+                <span>ReactJS</span><span>ChartJS</span><span>Material UI</span
+                ><span>NodeJS REST</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-year"
+                  ><i class="fa-regular fa-calendar"></i> 2026</span
+                >
+                <button
+                  class="btn-text-detail btn-detail-trigger"
+                  data-project-id="18"
+                >
+                  Detail <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+       CALL TO ACTION (PORTFOLIO CTA BANNER)
+       ================================================= -->
+    <section class="cta-banner-section">
+      <div class="container">
+        <div class="cta-banner-box" data-aos="zoom-in" data-aos-duration="800">
+          <div class="cta-banner-content">
+            <h2 class="cta-banner-title">
+              Project Anda Bisa Menjadi Portofolio Kami Berikutnya
+            </h2>
+            <p class="cta-banner-desc">
+              Konsultasikan kebutuhan website, aplikasi, atau project IT Anda
+              sekarang juga secara gratis bersama tim developer kami.
+            </p>
+            <div class="cta-banner-buttons">
+              <a
+                href="https://wa.me/6283199745933?text=Halo%20Admin%20Jasa%20Joki%20Web,%20saya%20ingin%20konsultasi%20project..."
+                target="_blank"
+                class="btn btn-primary"
+              >
+                <span>Chat WhatsApp</span>
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+              <a href="#layanan" class="btn btn-outline-white">
+                <span>Lihat Layanan</span>
+                <i class="fa-solid fa-list-check"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+       ALUR PEMESANAN (TIMELINE)
+       ================================================= -->
+    <section class="ordering-timeline-section">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tagline">Proses Pengerjaan</span>
+          <h2 class="section-title">Alur Pemesanan Mudah & Transparan</h2>
+          <p class="section-subtitle">
+            Kami menerapkan alur kerja terstruktur agar hasil project sesuai
+            ekspektasi dan selesai tepat waktu.
+          </p>
+        </div>
+
+        <!-- Horizontal/Vertical Timeline -->
+        <div class="timeline-wrapper">
+          <div class="timeline-line"></div>
+
+          <!-- Step 1 -->
+          <div class="timeline-step" data-aos="fade-up" data-aos-delay="100">
+            <div class="step-num">1</div>
+            <h3 class="step-title">Hubungi Admin</h3>
+            <p class="step-desc">
+              Hubungi kami via WhatsApp / Email untuk memaparkan kebutuhan ide /
+              tugas kuliah IT Anda.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="timeline-step" data-aos="fade-up" data-aos-delay="200">
+            <div class="step-num">2</div>
+            <h3 class="step-title">Konsultasi</h3>
+            <p class="step-desc">
+              Diskusi teknis mengenai requirement, bahasa pemrograman, database,
+              serta cakupan fitur program.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="timeline-step" data-aos="fade-up" data-aos-delay="300">
+            <div class="step-num">3</div>
+            <h3 class="step-title">Penawaran Harga</h3>
+            <p class="step-desc">
+              Kami memberikan penawaran harga terbaik yang transparan beserta
+              estimasi waktu pengerjaan.
+            </p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="timeline-step" data-aos="fade-up" data-aos-delay="400">
+            <div class="step-num">4</div>
+            <h3 class="step-title">Pembayaran DP</h3>
+            <p class="step-desc">
+              Project resmi berjalan setelah Anda membayarkan uang muka (DP)
+              sesuai nominal kesepakatan.
+            </p>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="timeline-step" data-aos="fade-up" data-aos-delay="500">
+            <div class="step-num">5</div>
+            <h3 class="step-title">Pengerjaan</h3>
+            <p class="step-desc">
+              Developer kami mulai mengoding project. Kami memberikan update
+              progres pengerjaan secara berkala.
+            </p>
+          </div>
+
+          <!-- Step 6 -->
+          <div class="timeline-step" data-aos="fade-up" data-aos-delay="600">
+            <div class="step-num">6</div>
+            <h3 class="step-title">Revisi</h3>
+            <p class="step-desc">
+              Kami mendemokan program. Anda dapat melakukan peninjauan/request
+              revisi agar program 100% pas.
+            </p>
+          </div>
+
+          <!-- Step 7 -->
+          <div class="timeline-step" data-aos="fade-up" data-aos-delay="700">
+            <div class="step-num">7</div>
+            <div class="step-num-icon">
+              <i class="fa-solid fa-flag-checkered"></i>
+            </div>
+            <h3 class="step-title">Project Selesai</h3>
+            <p class="step-desc">
+              Pelunasan sisa tagihan, dilanjutkan penyerahan source code lengkap
+              serta video tutorial/manual panduan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+       GALERI PROJECT (MASONRY GRID & LIGHTBOX)
+       ================================================= -->
+    <section class="gallery-section">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tagline">Visual Galeri</span>
+          <h2 class="section-title">Galeri Hasil Project</h2>
+          <p class="section-subtitle">
+            Kumpulan tangkapan layar (screenshot) antarmuka website dan aplikasi
+            yang telah sukses kami kembangkan.
+          </p>
+        </div>
+
+        <!-- Masonry Grid Layout (Minimal 24 items) -->
+        <div class="gallery-masonry" data-aos="fade-up">
+          <!-- Gallery Item 1 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/web-template-1.svg"
+              alt="Screenshot Project 1 - Dashboard"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">E-Learning Admin Dashboard</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 2 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/mobile-template-1.svg"
+              alt="Screenshot Project 2 - Mobile Login"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Food Delivery App Login</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 3 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/web-template-2.svg"
+              alt="Screenshot Project 3 - E-Commerce Shop"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Clothing Brand E-Store</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 4 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/database-template.svg"
+              alt="Screenshot Project 4 - Database Schema"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Relational database ERD</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 5 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/mobile-template-2.svg"
+              alt="Screenshot Project 5 - Mobile Graph"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">E-Wallet Transaction View</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 6 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/desktop-template.svg"
+              alt="Screenshot Project 6 - Desktop POS"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Inventory Standalone Client</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 7 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/uiux-template.svg"
+              alt="Screenshot Project 7 - UIUX Design Workspace"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Fintech Mobile UI Wireframe</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 8 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/web-template-3.svg"
+              alt="Screenshot Project 8 - Creative Agency Page"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Marketing Agency Showcase</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+
+          <!-- Gallery Item 9 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/web-template-2.svg"
+              alt="Screenshot Project 9 - Travel booking"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Tour Travel Landing Page</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 10 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/mobile-template-1.svg"
+              alt="Screenshot Project 10 - Workout Tracker"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Fitness Android app UI</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 11 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/web-template-1.svg"
+              alt="Screenshot Project 11 - Clinic System"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Klinik Rekam Medis Web Portal</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 12 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/desktop-template.svg"
+              alt="Screenshot Project 12 - Library App"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Perpustakaan Java Swing App</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 13 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/database-template.svg"
+              alt="Screenshot Project 13 - SQL DB Schema"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">E-Commerce SQL Database design</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 14 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/uiux-template.svg"
+              alt="Screenshot Project 14 - Web design wireframe"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Figma SaaS Landing Frame</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 15 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/mobile-template-2.svg"
+              alt="Screenshot Project 15 - Mobile stats"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Cryptocurrency Android UI</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 16 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/web-template-3.svg"
+              alt="Screenshot Project 16 - Company Profile"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Digital Agency Landing Grid</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+
+          <!-- Gallery Item 17 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/web-template-1.svg"
+              alt="Screenshot Project 17 - School system"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">School Academic Dashboard</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 18 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/mobile-template-1.svg"
+              alt="Screenshot Project 18 - Chat App"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Messaging App Login Layout</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 19 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/web-template-2.svg"
+              alt="Screenshot Project 19 - Food store"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Bakery Shop Website UI</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 20 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/database-template.svg"
+              alt="Screenshot Project 20 - HR schema"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">HR System MySQL Schema</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 21 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/mobile-template-2.svg"
+              alt="Screenshot Project 21 - Mobile graph"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">SaaS Analytics Mobile App</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 22 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/desktop-template.svg"
+              alt="Screenshot Project 22 - Desktop Billing"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Billing Hotel Desktop System</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 23 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/uiux-template.svg"
+              alt="Screenshot Project 23 - Mobile UI flow"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Figma Mobile App Prototype</span>
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+          <!-- Gallery Item 24 -->
+          <div class="gallery-item">
+            <img
+              src="assets/images/web-template-3.svg"
+              alt="Screenshot Project 24 - Portfolio Grid"
+              class="gallery-img"
+            />
+            <div class="gallery-overlay">
+              <span class="gallery-title"
+                >Personal Developer Portfolio Layout</span
+              >
+              <i class="fa-solid fa-expand gallery-icon"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+       TESTIMONI (CLIENT REVIEW CAROUSEL SLIDER)
+       ================================================= -->
+    <section id="testimoni" class="testimonials-section">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tagline">Apa Kata Client</span>
+          <h2 class="section-title">
+            Kepuasan Pelanggan Adalah Prioritas Kami
+          </h2>
+          <p class="section-subtitle">
+            Ulasan jujur dari mahasiswa, UMKM, dan pemilik usaha yang telah
+            menggunakan jasa coding kami.
+          </p>
+        </div>
+
+        <!-- Carousel Wrapper -->
+        <div class="slider-outer-wrapper" data-aos="fade-up">
+          <div id="testimonialSlider" class="testimonial-slider">
+            <!-- Slide 1 -->
+            <div class="testimonial-slide">
+              <div class="slide-card">
+                <div class="client-rating">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="client-quote">
+                  "Sangat terbantu! Tugas akhir sistem absensi Laravel saya
+                  selesai tepat waktu. Kodingannya bersih dan gampang dipahami
+                  pas saya mau sidang. Terima kasih Jasa Joki Web!"
+                </p>
+                <div class="client-info">
+                  <div class="client-img-fallback">RH</div>
+                  <div>
+                    <h4 class="client-name">Rian Hidayat</h4>
+                    <span class="client-role"
+                      >Mahasiswa Teknik Informatika</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <div class="slide-card">
+                <div class="client-rating">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="client-quote">
+                  "Puas banget order website company profile buat UMKM songket
+                  saya. Tampilannya elegan kayak website premium Jakarta.
+                  Pengunjung toko online naik signifikan setelah dibuatin
+                  landing page."
+                </p>
+                <div class="client-info">
+                  <div class="client-img-fallback">NS</div>
+                  <div>
+                    <h4 class="client-name">Novi Sartika</h4>
+                    <span class="client-role">Owner UMKM Songket Indah</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide">
+              <div class="slide-card">
+                <div class="client-rating">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="client-quote">
+                  "Program kasir NetBeans Java saya sering error di bagian
+                  koneksi database. Pas diserahin ke tim Joki Web langsung beres
+                  di-debug dalam sehari aja. Top markotop pelayanannya!"
+                </p>
+                <div class="client-info">
+                  <div class="client-img-fallback">AP</div>
+                  <div>
+                    <h4 class="client-name">Aris Pratama</h4>
+                    <span class="client-role">Pemilik Toko Aris Mart</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="testimonial-slide">
+              <div class="slide-card">
+                <div class="client-rating">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="client-quote">
+                  "Adminnya ramah dan fast response pas konsultasi requirements
+                  sistem inventory. Progres dikasih tau berkala jadi kita ga
+                  khawatir. Pembayaran DP juga amanah."
+                </p>
+                <div class="client-info">
+                  <div class="client-img-fallback">DW</div>
+                  <div>
+                    <h4 class="client-name">Dina Wijaya</h4>
+                    <span class="client-role">Staff Operasional Logistik</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="testimonial-slide">
+              <div class="slide-card">
+                <div class="client-rating">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="client-quote">
+                  "Skripsi saya mengenai Algoritma K-Means Kelompok Tani selesai
+                  dengan program Laravel yang lancar jaya. Dikasih video
+                  tutorial cara jalaninnya juga di laptop saya. Recommended
+                  bgt!"
+                </p>
+                <div class="client-info">
+                  <div class="client-img-fallback">FR</div>
+                  <div>
+                    <h4 class="client-name">Fajar Ramadhan</h4>
+                    <span class="client-role">Alumni Sistem Informasi</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 6 -->
+            <div class="testimonial-slide">
+              <div class="slide-card">
+                <div class="client-rating">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="client-quote">
+                  "Website Klinik kami sekarang lebih cepat load-nya. Sebelumnya
+                  pakai template gratisan banyak bug-nya. Setelah di-redesign
+                  total sama tim ini, jadinya modern dan lancar sekali diakses
+                  pasien."
+                </p>
+                <div class="client-info">
+                  <div class="client-img-fallback">DR</div>
+                  <div>
+                    <h4 class="client-name">dr. Hendri Kurnia</h4>
+                    <span class="client-role"
+                      >Direktur Klinik Sehat Palembang</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 7 -->
+            <div class="testimonial-slide">
+              <div class="slide-card">
+                <div class="client-rating">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="client-quote">
+                  "Aplikasi penjualan sales Android-nya responsive banget.
+                  Sesuai request dan sinkron dengan database server hosting
+                  MySQL kami. Kerjanya cepet dan rapi banget!"
+                </p>
+                <div class="client-info">
+                  <div class="client-img-fallback">MS</div>
+                  <div>
+                    <h4 class="client-name">M. Syahputra</h4>
+                    <span class="client-role">Founder CV Mitra Palembang</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 8 -->
+            <div class="testimonial-slide">
+              <div class="slide-card">
+                <div class="client-rating">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="client-quote">
+                  "Desain UI/UX Figma-nya bener-bener cakep dan detail banget.
+                  Skema warna dark mode plus grid layoutnya rapi banget. Mantep
+                  deh ga nyesel order di sini."
+                </p>
+                <div class="client-info">
+                  <div class="client-img-fallback">AL</div>
+                  <div>
+                    <h4 class="client-name">Aulia Lestari</h4>
+                    <span class="client-role">Product Designer Freelance</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slider Controls -->
+          <div class="slider-controls">
+            <button
+              id="prevBtn"
+              class="slider-control-btn"
+              aria-label="Previous Slide"
+            >
+              <i class="fa-solid fa-arrow-left"></i>
+            </button>
+            <div id="sliderDots" class="slider-dots"></div>
+            <button
+              id="nextBtn"
+              class="slider-control-btn"
+              aria-label="Next Slide"
+            >
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+       FAQ SECTION (ACCORDION)
+       ================================================= -->
+    <section id="faq" class="faq-section">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tagline">Pertanyaan Umum</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Temukan jawaban cepat untuk pertanyaan-pertanyaan yang sering
+            ditanyakan pelanggan seputar jasa joki kami.
+          </p>
+        </div>
+
+        <!-- FAQ Accordion (10 Panels) -->
+        <div class="faq-accordion" data-aos="fade-up">
+          <!-- FAQ Item 1 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span
+                >Bagaimana cara memesan jasa joki coding / pembuatan
+                website?</span
+              >
+              <i class="fa-solid fa-chevron-down accordion-icon"></i>
+            </button>
+            <div class="accordion-content">
+              <p>
+                Caranya sangat mudah! Anda cukup menekan tombol "Hubungi
+                WhatsApp" untuk terhubung langsung dengan admin kami. Jelaskan
+                ide project, requirement tugas kuliah, atau kebutuhan bisnis
+                Anda secara detail.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>Apakah melayani mahasiswa di luar kota Palembang?</span>
+              <i class="fa-solid fa-chevron-down accordion-icon"></i>
+            </button>
+            <div class="accordion-content">
+              <p>
+                Ya! Walaupun nama brand kami Jasa Joki Web, kami melayani
+                pemesanan secara online dari seluruh wilayah di Indonesia
+                (Jakarta, Bandung, Surabaya, Yogyakarta, Medan, dll) secara
+                remote jarak jauh.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span
+                >Berapa biaya/tarif jasa pembuatan website atau tugas IT?</span
+              >
+              <i class="fa-solid fa-chevron-down accordion-icon"></i>
+            </button>
+            <div class="accordion-content">
+              <p>
+                Biaya disesuaikan dengan tingkat kerumitan fitur, deadline
+                waktu, serta bahasa pemrograman yang digunakan. Kami mematok
+                tarif bersahabat mulai dari Rp 450.000 untuk Landing Page
+                sederhana dan disesuaikan bagi kantong mahasiswa.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>Apakah pengerjaannya bisa sistem DP (Down Payment)?</span>
+              <i class="fa-solid fa-chevron-down accordion-icon"></i>
+            </button>
+            <div class="accordion-content">
+              <p>
+                Tentu saja. Untuk menjamin rasa aman dan komitmen kerja,
+                pembayaran dilakukan dengan sistem DP (biasanya 30% - 50% di
+                awal). Sisa pelunasan dilakukan setelah program selesai diuji
+                bersama dan siap diserahkan.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 5 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>Apakah source code diserahkan sepenuhnya ke client?</span>
+              <i class="fa-solid fa-chevron-down accordion-icon"></i>
+            </button>
+            <div class="accordion-content">
+              <p>
+                Ya, 100% full source code diserahkan langsung kepada Anda
+                setelah tagihan dilunasi. Kami tidak mengunci source code
+                sehingga Anda bebas mengedit atau mendeploy ulang program di
+                masa mendatang.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 6 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>Apakah ada garansi revisi jika program masih error?</span>
+              <i class="fa-solid fa-chevron-down accordion-icon"></i>
+            </button>
+            <div class="accordion-content">
+              <p>
+                Ya, kami bergaransi revisi gratis jika terjadi error/bug pada
+                fitur program yang telah disepakati di awal. Kami menjamin
+                program berjalan normal dan siap digunakan.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 7 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span
+                >Bahasa pemrograman / teknologi apa saja yang dikuasai?</span
+              >
+              <i class="fa-solid fa-chevron-down accordion-icon"></i>
+            </button>
+            <div class="accordion-content">
+              <p>
+                Tim kami menguasai: HTML, CSS, JavaScript, PHP Native, Framework
+                Laravel, CodeIgniter, React JS, NodeJS, Database MySQL, Oracle,
+                Java (Desktop Swing/NetBeans), Android Studio, Python basic,
+                serta UI/UX Design Figma.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 8 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>Apakah dibantu dionlinekan (deploy) ke hosting?</span>
+              <i class="fa-solid fa-chevron-down accordion-icon"></i>
+            </button>
+            <div class="accordion-content">
+              <p>
+                Tentu. Jika Anda memesan website beserta domain & hosting, tim
+                kami yang akan menyeting domain, server VPS/cPanel, hingga
+                website aktif online diakses publik.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 9 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>Berapa lama estimasi waktu pengerjaan project?</span>
+              <i class="fa-solid fa-chevron-down accordion-icon"></i>
+            </button>
+            <div class="accordion-content">
+              <p>
+                Untuk pengerjaan tugas kuliah biasanya berkisar 1 - 3 hari.
+                Untuk sistem informasi skripsi berkisar 1 - 2 minggu, sedangkan
+                website instansi/perusahaan skala besar berkisar 2 - 4 minggu
+                tergantung tingkat kompleksitas.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 10 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span
+                >Bagaimana jika saya butuh penjelasan code untuk persiapan
+                sidang skripsi?</span
+              >
+              <i class="fa-solid fa-chevron-down accordion-icon"></i>
+            </button>
+            <div class="accordion-content">
+              <p>
+                Khusus pembuat skripsi IT, kami menyertakan penjelasan skema
+                database ERD, petunjuk instalasi, serta bimbingan penjelasan
+                logika baris kode program utama agar Anda percaya diri saat demo
+                di depan dosen penguji.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+       CALL TO ACTION (FINAL BANNER)
+       ================================================= -->
+    <section class="cta-final-section">
+      <div class="cta-final-grid"></div>
+      <div class="container text-center">
+        <div class="cta-final-box" data-aos="zoom-in">
+          <h2 class="cta-final-title">Siap Mengerjakan Project Anda</h2>
+          <p class="cta-final-subtitle">
+            Jangan tunda lagi, konsultasikan project atau tugas coding Anda
+            bersama ahlinya sekarang juga.
+          </p>
+          <a
+            href="https://wa.me/6283199745933?text=Halo%20Admin%20Jasa%20Joki%20Web,%20saya%20ingin%20tanya%20mengenai%20project..."
+            target="_blank"
+            class="btn btn-whatsapp-lg"
+          >
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>Konsultasi Lewat WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+       FOOTER SECTION
+       ================================================= -->
+    <footer id="kontak" class="main-footer">
+      <div class="container footer-grid">
+        <!-- Column 1: Brand Info -->
+        <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+          <a href="#beranda" class="footer-logo">
+            <span class="logo-accent">&lt;</span>Jasa<span class="logo-brand">
+              Joki Web</span
+            ><span class="logo-accent">/&gt;</span>
+          </a>
+          <p class="footer-about">
+            Digital Software House Agency terbaik di kota Palembang. Menyediakan
+            solusi coding website, Android, desktop, database, skripsi IT, dan
+            tugas pemrograman terpercaya.
+          </p>
+          <div class="footer-socials">
+            <a
+              href="https://instagram.com/jokiwebpalembang"
+              target="_blank"
+              aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a
+              href="https://tiktok.com/@jokiwebpalembang"
+              target="_blank"
+              aria-label="TikTok"
+              ><i class="fa-brands fa-tiktok"></i
+            ></a>
+            <a
+              href="https://github.com/jokiwebpalembang"
+              target="_blank"
+              aria-label="GitHub"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+          <h4 class="footer-col-title">Navigasi Cepat</h4>
+          <ul class="footer-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#layanan">Layanan IT</a></li>
+            <li><a href="#portofolio">Portofolio Project</a></li>
+            <li><a href="#harga">Paket Harga</a></li>
+            <li><a href="#testimoni">Testimoni Client</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Contact Info -->
+        <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+          <h4 class="footer-col-title">Kontak & Alamat</h4>
+          <ul class="footer-contact-info">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Plaju, Kota Palembang, Sumatera Selatan, Indonesia</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:jokiwebpalembang@gmail.com"
+                >jokiwebpalembang@gmail.com</a
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+6283199745933">+62 822-8956-5614</a>
+            </li>
+            <li>
+              <i class="fa-brands fa-whatsapp"></i>
+              <a href="https://wa.me/6283199745933" target="_blank"
+                >Chat WhatsApp (Fast Response)</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-bottom text-center">
+        <div class="container">
+          <p class="copyright-text">
+            &copy; 2026 Jasa Joki Web. All Rights Reserved. Built with
+            <i class="fa-solid fa-heart text-red-500"></i> for Digital
+            Excellence.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- =================================================
+       FLOATING ACTIONS & OVERLAYS
+       ================================================= -->
+    <!-- Floating WhatsApp -->
+    <a
+      href="https://wa.me/6283199745933?text=Halo%20Admin%20Jasa%20Joki%20Web..."
+      target="_blank"
+      class="whatsapp-float"
+      aria-label="WhatsApp Chat"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+      <span class="float-tooltip">Konsultasi Gratis</span>
+    </a>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollTop" class="scroll-to-top-btn" aria-label="Scroll to Top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- =================================================
+       MODAL DETAIL PORTOFOLIO (PREMIUM POPUP)
+       ================================================= -->
+    <div id="projectModal" class="modal-overlay">
+      <div class="modal-card">
+        <button
+          id="modalClose"
+          class="modal-close-btn"
+          aria-label="Close Modal"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="modal-grid">
+          <div class="modal-img-col">
+            <img
+              id="modalImg"
+              src="assets/images/web-template-1.svg"
+              alt="Project Screenshot"
+              class="modal-img"
+            />
+          </div>
+          <div class="modal-info-col">
+            <div class="modal-header-info">
+              <span id="modalCategory" class="modal-badge-category"
+                >Website</span
+              >
+              <span id="modalStatus" class="modal-badge-status bg-green"
+                >Selesai</span
+              >
+            </div>
+            <h3 id="modalTitle" class="modal-project-title">Nama Project</h3>
+            <p id="modalDesc" class="modal-project-desc">
+              Deskripsi singkat project yang dikerjakan.
+            </p>
+
+            <div class="modal-meta-section">
+              <div class="meta-row">
+                <span class="meta-label">Tahun Pembuatan:</span>
+                <span id="modalYear" class="meta-value">2026</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">Teknologi:</span>
+                <div id="modalTech" class="modal-tags">
+                  <!-- Injected dynamically -->
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-features-section">
+              <h4 class="features-heading">Fitur-fitur Utama:</h4>
+              <ul id="modalFeatures" class="modal-features-list">
+                <!-- Injected dynamically -->
+              </ul>
+            </div>
+
+            <div class="modal-footer-cta">
+              <a
+                href="https://wa.me/6283199745933?text=Halo%20Admin%20Jasa%20Joki%20Web,%20saya%20tertarik%20dengan%20project%20..."
+                target="_blank"
+                id="modalCtaBtn"
+                class="btn btn-primary btn-full"
+              >
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Pesan Project Serupa</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================================================
+       LIGHTBOX OVERLAY FOR GALLERY
+       ================================================= -->
+    <div id="lightboxOverlay" class="lightbox-overlay">
+      <button class="lightbox-close-btn" aria-label="Close Lightbox">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <button class="lightbox-nav-btn prev" aria-label="Previous Image">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <div class="lightbox-content">
+        <img id="lightboxImg" src="" alt="Fullscreen Screenshot" />
+        <div id="lightboxCaption" class="lightbox-caption">
+          Description of project
+        </div>
+      </div>
+      <button class="lightbox-nav-btn next" aria-label="Next Image">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </div>
+
+    <!-- =================================================
+       SCRIPTS REFERENCES
+       ================================================= -->
+    <!-- AOS (Animate On Scroll) JS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <!-- Main Script -->
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,88 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121214"/>
+      <stop offset="1" stop-color="#1A1A1E"/>
+    </linearGradient>
+    <linearGradient id="figmaGrad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F24E1E"/>
+      <stop offset="0.5" stop-color="#A259FF"/>
+      <stop offset="1" stop-color="#1ABC9C"/>
+    </linearGradient>
+    <linearGradient id="rectGrad" x1="0" y1="0" x2="120" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Figma style editor background -->
+  <rect width="800" height="500" rx="16" fill="url(#bgGrad)"/>
+  <rect x="0.5" y="0.5" width="799" height="499" rx="15.5" stroke="#27272A" stroke-opacity="0.8"/>
+
+  <!-- Top Editor Bar -->
+  <rect x="1" y="1" width="798" height="44" fill="#1C1C1F" rx="15"/>
+  <rect x="1" y="30" width="798" height="15" fill="#1C1C1F"/>
+  <circle cx="20" cy="23" r="6" fill="#EF4444"/>
+  <circle cx="36" cy="23" r="6" fill="#F59E0B"/>
+  <circle cx="52" cy="23" r="6" fill="#10B981"/>
+
+  <!-- Figma Logo Icon dynamic -->
+  <circle cx="96" cy="23" r="8" fill="url(#figmaGrad)"/>
+  <rect x="114" y="19" width="80" height="8" rx="4" fill="#E4E4E7"/>
+  
+  <!-- Editor Tools -->
+  <rect x="300" y="10" width="200" height="28" rx="6" fill="#27272A"/>
+  <rect x="312" y="18" width="12" height="12" rx="2" fill="#E4E4E7"/>
+  <rect x="336" y="18" width="12" height="12" rx="2" fill="#64748B"/>
+  <rect x="360" y="18" width="12" height="12" rx="2" fill="#64748B"/>
+  <rect x="384" y="18" width="12" height="12" rx="2" fill="#64748B"/>
+  <rect x="408" y="18" width="12" height="12" rx="2" fill="#64748B"/>
+
+  <!-- Sidebar Left: Layers & Pages -->
+  <rect x="12" y="56" width="160" height="432" rx="8" fill="#1C1C1F"/>
+  <rect x="24" y="76" width="136" height="12" rx="4" fill="#64748B"/>
+  <!-- Layers items -->
+  <rect x="24" y="112" width="100" height="8" rx="4" fill="#3F3F46"/>
+  <rect x="36" y="132" width="80" height="8" rx="4" fill="#3F3F46"/>
+  <rect x="36" y="152" width="90" height="8" rx="4" fill="#3B82F6"/>
+  <rect x="36" y="172" width="70" height="8" rx="4" fill="#3F3F46"/>
+  <rect x="36" y="192" width="85" height="8" rx="4" fill="#3F3F46"/>
+
+  <!-- Sidebar Right: Properties Inspector -->
+  <rect x="628" y="56" width="160" height="432" rx="8" fill="#1C1C1F"/>
+  <rect x="644" y="76" width="128" height="16" rx="4" fill="#27272A"/>
+  <rect x="644" y="108" width="60" height="8" rx="4" fill="#64748B"/>
+  <rect x="644" y="128" width="128" height="32" rx="6" fill="#27272A"/>
+  <!-- sliders / properties -->
+  <rect x="644" y="180" width="50" height="8" rx="4" fill="#64748B"/>
+  <rect x="644" y="196" width="128" height="8" rx="4" fill="#27272A"/>
+  <rect x="644" y="220" width="40" height="8" rx="4" fill="#64748B"/>
+  <rect x="644" y="236" width="80" height="8" rx="4" fill="#27272A"/>
+
+  <!-- Canvas Area (Center) -->
+  <!-- Grid Lines inside Canvas -->
+  <rect x="184" y="56" width="432" height="432" fill="#18181B"/>
+  
+  <!-- Canvas Mockups -->
+  <!-- Artboard 1: Desktop Web -->
+  <rect x="204" y="96" width="220" height="150" fill="#09090B" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="204" y="80" width="100" height="12" rx="2" fill="#3B82F6"/>
+  <rect x="220" y="112" width="188" height="12" rx="4" fill="#27272A"/>
+  <rect x="220" y="136" width="140" height="60" rx="6" fill="url(#rectGrad)"/>
+  <circle cx="340" cy="216" r="14" fill="#27272A"/>
+
+  <!-- Artboard 2: Mobile UI -->
+  <rect x="456" y="96" width="136" height="240" fill="#09090B" stroke="#27272A" stroke-width="2"/>
+  <rect x="456" y="80" width="70" height="12" rx="2" fill="#52525B"/>
+  <!-- phone mockup widgets -->
+  <circle cx="524" cy="140" r="24" fill="#18181B"/>
+  <circle cx="524" cy="140" r="24" stroke="url(#rectGrad)" stroke-width="4"/>
+  <rect x="472" y="186" width="104" height="12" rx="6" fill="#27272A"/>
+  <rect x="472" y="210" width="104" height="12" rx="6" fill="#27272A"/>
+  <rect x="472" y="234" width="104" height="32" rx="8" fill="#3B82F6"/>
+
+  <!-- Design Annotations & Vector lines -->
+  <path d="M 436 216 L 472 216" fill="none" stroke="#EC4899" stroke-width="2"/>
+  <circle cx="436" cy="216" r="3" fill="#EC4899"/>
+  <rect x="424" y="224" width="40" height="12" rx="2" fill="#EC4899"/>
+</svg>
